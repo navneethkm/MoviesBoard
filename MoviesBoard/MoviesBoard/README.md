@@ -20,6 +20,6 @@ Features:
 
 ---
 ✅ Works on iOS 16+  
-✅ No external dependencies
+✅ No external dependencie
 
 
